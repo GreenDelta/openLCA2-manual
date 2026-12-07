@@ -96,7 +96,7 @@ Export the SimaPro project together with its libraries/background databases, suc
 ### Mapping files
 
 - A mapping file is **not required** if the imported model will use only the SimaPro databases and LCIA methods.
-- If openLCA Nexus LCIA methods are to be used, a mapping file is required to map SimaPro elementary flows to the corresponding openLCA reference flows. See [Using mapping files in openLCA](./databases/mapping_validation.md).
+- If openLCA Nexus LCIA methods are to be used, a mapping file is required to map SimaPro elementary flows to the corresponding openLCA reference flows. A comprehensive mapping file from SimaPro to openLCA is avaible at [openLCA Nexus](https://nexus.openlca.org/utility/SimaPro%20to%20openLCA%20mapping%20file).
 
 ### Importing multiple CSV files
 
