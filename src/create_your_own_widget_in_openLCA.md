@@ -38,6 +38,6 @@ Internally, widgets use a shared IPC server so they can read and write data sets
 
 You can follow the agent’s progress in openLCA.
 
-- ![Widget build progress in openLCA](./media/widget_image-08.png)
+![Widget build progress in openLCA](./media/widget_image-08.png)
 
 You can also connect the agent to an existing widget and refine it as you go.
