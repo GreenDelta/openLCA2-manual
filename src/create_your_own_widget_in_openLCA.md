@@ -3,6 +3,8 @@
 When you repeat a task in openLCA, you can now build a widget using natural language and reuse it whenever you need to repeat the workflow. A widget is a small app that works with your active database. Describe what you want to select, what the tool should do, and what you want to see at the end.
 Internally, widgets use a shared IPC server so they can read and write data sets or run calculations via the IPC protocol. They use web technology and can be displayed directly in openLCA via an embedded browser or opened in an external browser.
 
+you can use AI to build the widgets, but it is not used to run them then. These are just stand-alone small applications that run on the IPC server on top of an activated database.  
+When you use the MCP server to build an openLCA widget, the server can access the active database. You can develop the widget with an empty database or one that contains example data, then use it with a different database.
 
 ## Activating  the widget feature in openLCA
 
