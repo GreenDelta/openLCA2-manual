@@ -1,8 +1,8 @@
 # Build your own custom widgets in openLCA (v2.6.2 onwards)
 
-When you find yourself repeating a task in openLCA, you can build a widget and reuse it whenever you need that workflow. A widget is a small app that works with your active database. You might use one to compare calculation results, review flow mappings, or guide someone through a recurring data entry task.
-Start with a task you know well. Describe what you want to select, what the widget should do, and what you want to see at the end. You can give that description to an AI agent to build a first version.
-Widgets use openLCA’s IPC server to access the active database. Depending on how they are built, they can read or write datasets and run calculations. You can open a widget inside openLCA or in a web browser.
+When you find yourself repeating a task in openLCA, you can build a widget and reuse it whenever you need that workflow. A widget is a small app that works with your active database. You might use one to compare calculation results, review flow mappings, reading data from BoMs and excels, and pother endless possibilities.
+To test it, start with a task you know well. Describe what you want to select, what the widget should do, and what you want to see at the end. You can give that description to an AI agent to build a first version.
+Widgets use openLCA’s IPC server so they can read and write data sets or run calculations via the IPC protocol. They use web technology and can be displayed directly in openLCA via an embedded browser widget or opened in an external browser.. Depending on how they are built, they can read or write datasets and run calculations. You can open a widget inside openLCA or in a web browser.
 
 > **Note.** 
 >While connected through MCP, the AI tool can access data from the active database. The widget can run locally and use the database without sending its data to the AI tool.
@@ -47,15 +47,13 @@ Here is an example of a widget running in openLCA.
 
    ![Widget build progress in openLCA](./media/widget_image-08.png)
 
-## Test and refine the widget
+## Test and refine the widget - starting out
 
-The first version may open but still miss part of your workflow. It might use the wrong unit, skip an action while data is loading, or show an empty result without explaining why. Treat that first run as a test.
+Like any tool developement process, developing a widget may require some iterations and general good practices are recommended. The tool you develop is as good as the clarity of your description.
+The first version of your widget may open but still miss part of your workflow. It might not have a proper unit check for building something, skip an action while data is loading, or show an empty result without explaining why. Treat that first run as a test.
 
 1. **Try a case you can verify.** Use a small dataset or a calculation you’ve already run in openLCA. Check that the widget reads the expected data and returns the result in the right units.
 2. **Describe exactly what happened.** Tell the agent what you selected, what you clicked, what you expected, and what you saw. Include any error message or a screenshot.
 3. **Continue with the same widget.** If you reconnect later, select the existing widget by name in the **MCP Server** dialog. Ask the agent to make a focused change, then repeat the same test.
 4. **Try a second case.** Once the first case works, check what happens with missing inputs, an empty result, or a larger dataset. Export the widget when you have a version you want to keep or share.
 
-For example, if the widget skips a file while another file is loading, give the agent a reproducible test and the behavior you want:
-
-> I selected the source ZIP and then selected the target ZIP before the source finished loading. The target filename appeared, but the widget still said “No target loaded.” Please disable the target picker while the source is loading, show when the source is ready, and verify that I can then load the target successfully.
