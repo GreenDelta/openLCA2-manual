@@ -21,10 +21,10 @@ The AI assistant can then call these tools during a conversation.
 For example, it can use:
 
 - search_data to search for data sets (datasets include all database elements such as flows, processes, units, EPDs, product systems, LCIA methods, social indicators);
-- get_data to inspect a data set;
-- get_providers to find possible providers;
-- save_data to save supported data; and
-- create_product_system to create a product system.
+- get_data to inspect a data set
+- get_providers to find possible providers
+- save_data to save supported data
+- create_product_system to create a product system
 
 The available functions depend on the tools provided by the openLCA MCP server.
 
