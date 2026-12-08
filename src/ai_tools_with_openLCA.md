@@ -12,19 +12,6 @@ Both features can be found under **Tools > Developer tools**. Together they offe
 
 *IPC and MCP server options under Developer tools*
 
-## Get started with the openLCA MCP server
-
-1. Open a practice database or a copy of the database you want to use. (Note: when starting out testing, it is advised to work with open-source databases such as BAFU or an empty database)
-2. Select **Tools > Developer tools > MCP Server** in openLCA and start the server. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.
-3. In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. Enable it in an agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090 and IPC server on port 8080".
-4. If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
-5. Test the connection, for example ask the assistant to find the number of processes in the active database or look for a process you recognize and compare the answer with the data set you can find in openLCA. The MCP Server dialog's **Tool calls** list lets you confirm that the assistant queried openLCA.
-
-After your session, closing the MCP dialog leaves the server running. To stop it, use the stop button in the dialog or close the database. If you connect a hosted AI service through your client, check whether you can share the database information returned to the assistant. [openLCA MCP server source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpService.java) · [MCP Server dialog source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpDialog.java)
-
-> ***Note:*** AI tools can make mistakes when selecting data sets, units, providers, or parameters. Always check the model in openLCA before using the results.
-> The MCP server allows you to access the modelling functionality to accomplish your modelling tasks, however at times the AI tool might make subjective decisions which must be reviewed by the user.
-
 ## openLCA MCP server
 
 The **Model Context Protocol (MCP) server** lets an AI assistant use selected openLCA functions directly. When an AI tool connects to the MCP server, openLCA tells it which tools are available and which inputs these tools require.
@@ -44,6 +31,20 @@ The available functions depend on the tools provided by the openLCA MCP server.
 The current tool definitions can be found in the [openLCA MCP tool schemas](https://github.com/GreenDelta/olca-app/tree/master/olca-app/src/org/openlca/app/tools/mcp/tools/schemas).
 
 > ***Note:*** MCP can only use functions that are provided as MCP tools, these tools are currently being expanded. Until they are all available, other tasks must be carried out directly in openLCA or through another interface such as IPC.
+
+## Get started with the openLCA MCP server - Test it out in your LCA workflows!
+
+1. Open a practice database or a copy of the database you want to use. (Note: when starting out testing, it is advised to work with open-source databases such as BAFU or an empty database)
+2. Select **Tools > Developer tools > MCP Server** in openLCA and start the server. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.
+3. In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. Enable it in an agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090 and IPC server on port 8080".
+4. If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
+5. Test the connection, for example ask the assistant to find the number of processes in the active database or look for a process you recognize and compare the answer with the data set you can find in openLCA. The MCP Server dialog's **Tool calls** list lets you confirm that the assistant queried openLCA.
+
+After your session, closing the MCP dialog leaves the server running. To stop it, use the stop button in the dialog or close the database. If you connect a hosted AI service through your client, check whether you can share the database information returned to the assistant. [openLCA MCP server source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpService.java) · [MCP Server dialog source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpDialog.java)
+
+> ***Note:*** AI tools can make mistakes when selecting data sets, units, providers, or parameters. Always check the model in openLCA before using the results.
+> The MCP server allows you to access the modelling functionality to accomplish your modelling tasks, however at times the AI tool might make subjective decisions which must be reviewed by the user.
+
 
 ### Example: Build an LCA model of a brick wall with BAFU with example prompts
 
@@ -107,16 +108,3 @@ With IPC, you can (for example):
 Almost any workflow or function required when working with LCA or connecting to external tools can be handled with the IPC server.
 
 AI tools can help create or run these scripts. Users can use AI tools with the IPC server to do the tasks or create a script which the user can reuse to perform the following tasks without further use of AI.
-
-### Example: Create processes from an Excel file
-
-A user could ask an AI assistant:
-
-> Create a script to check this inventory in the Excel file "file_name" and create the foreground processes using the active database in openLCA.
-
-> 1. Read the inventory from the Excel file
-> 2. Search for corresponding flows in the openLCA database
-> 3. Check the units
-> 4. Find possible providers
-> 5. Match the inventory entries with the selected data sets
-> 6. Create the processes in openLCA
