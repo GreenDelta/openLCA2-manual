@@ -35,14 +35,16 @@ The current tool definitions can be found in the [openLCA MCP tool schemas](http
 
 1. Open a practice database or a copy of the database you want to use. (Note: when starting out testing, it is advised to work with open-source databases such as BAFU or an empty database)
 2. Select **Tools > Developer tools > MCP Server** in openLCA and start the server. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.
-3. In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. Enable it in an agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090 and IPC server on port 8080".
-4. If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
+3. In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. 
+4. OR Enable it in an AI agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090 and IPC server on port 8080".
 5. Test the connection, for example ask the assistant to find the number of processes in the active database or look for a process you recognize and compare the answer with the data set you can find in openLCA. The MCP Server dialog's **Tool calls** list lets you confirm that the assistant queried openLCA.
 
 After your session, closing the MCP dialog leaves the server running. To stop it, use the stop button in the dialog or close the database. If you connect a hosted AI service through your client, check whether you can share the database information returned to the assistant. [openLCA MCP server source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpService.java) · [MCP Server dialog source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpDialog.java)
 
 > ***Note:*** AI tools can make mistakes when selecting data sets, units, providers, or parameters. Always check the model in openLCA before using the results.
 > The MCP server allows you to access the modelling functionality to accomplish your modelling tasks, however at times the AI tool might make subjective decisions which must be reviewed by the user.
+
+> ***Note:***If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
 
 
 ### Example: Build an LCA model of a brick wall with BAFU with example prompts
@@ -63,9 +65,14 @@ Model the upstream supply of bricks for **one wall**. Open a practice database w
 
 3. Build and calculate
 
-   > I approve the plan. Save the process and create a product system that prefers default providers. Verify the brick link, then calculate **one wall** with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
+   > I approve the plan. Save the process and create a product system that prefers default providers.
+   
+4. Run a calculation
+> ***Note 2:*** In v 2.7.1 the assistant can run the calculation through a connected IPC server (from v2.7.2, the MCP server is expected to have far more features. You can also open the product system in openLCA, select **Calculate**, and enter the same settings. [openLCA calculation documentation](https://greendelta.github.io/openLCA-ApiDoc/results/calculate.html)
 
-In v 2.7.1 the assistant can run the calculation through a connected IPC server (from v2.7.2, the MCP server is expected to have far more features t. You can also open the product system in openLCA, select **Calculate**, and enter the same settings. [openLCA calculation documentation](https://greendelta.github.io/openLCA-ApiDoc/results/calculate.html)
+   > Connect to the IPC server on port 8080, verify the brick link, then calculate **one wall** with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
+
+
 
 Open the **Model graph** to check the brick provider link. In the example run, the climate change result was **227.83 kg CO₂ eq per wall**. A different database or provider can change the result.
 
