@@ -1,41 +1,41 @@
 # Build your own custom widgets in openLCA (openLCA v2.6.2 onwards)
 
-When you repeat a task in openLCA, you can now build a widget, using natural language to enable this workflow and reuse the wudget when you need to repeat it. A widget is a small app that works with your active database. Describe what you want to select, what the tool should do, and what you want to see at the end. 
+When you repeat a task in openLCA, you can now build a widget using natural language and reuse it whenever you need to repeat the workflow. A widget is a small app that works with your active database. Describe what you want to select, what the tool should do, and what you want to see at the end.
 
-Internally, they use a shared IPC server so they can read and write data sets or run calculations via the IPC protocol, giving you very advanced capabilities to build what you need and design highly customised workflows. They use web technology and can be displayed directly in openLCA via an embedded browser widget or opened in an external browser.
+Internally, widgets use a shared IPC server so they can read and write data sets or run calculations via the IPC protocol. They use web technology and can be displayed directly in openLCA via an embedded browser or opened in an external browser.
 
-Widgets are currently an experimental feature that needs to be enabled under File \> Preferences \> Experimental features \> Enable widget tooling:
+Widgets are currently an experimental feature. To enable them, go to **File → Preferences → Experimental features → Enable widget tooling**.
 
-![](../media/widget_image-01.png)
+![Enable widget tooling in openLCA Preferences](../media/widget_image-01.png)
 
-After a restart, you can then see the Widgets entry in the Tools menu:
+After restarting openLCA, you’ll see **Widgets** in the **Tools** menu.
 
-![](../media/widget_image-02.png)
+![Widgets entry in the Tools menu](../media/widget_image-02.png)
 
-When you click on this menu entry, the widget manager opens where you can see your current widgets. You can start them, open them in a web browser, or export and share them with others:
+Select **Widgets** to open the widget manager. From there, you can open your widgets in openLCA or in a web browser, or export them to share with others.
 
-![](../media/widget_image-03.png)
+![Widget manager with its context menu open](../media/widget_image-03.png)
 
-This is how a widget can look like:
+Here’s an example of a widget:
 
-![](../media/widget_image-04.png)
+![Example widget running in openLCA](../media/widget_image-04.png)
 
 ## Building widgets with AI agents
 
-When you enabled the widgets feature, you also see a widget menu in the MCP server dialog:
+Once you enable widget tooling, the **MCP Server** dialog also shows a **Widget** menu.
 
-![](../media/widget_image-05.png)
+![Widget menu in the MCP Server dialog](../media/widget_image-05.png)
 
-When you select the "New widget" option, it will create a new widget and start the widget server with it. An AI agent that connects to the MCP server has then tools to create widgets:
+Select **New widget** to create a widget and start its server. An AI agent connected to the MCP server can then use the widget tools.
 
-![](../media/widget_image-06.png)
+![Widget tools available to a connected AI agent](../media/widget_image-06.png)
 
-You can connect AI agents via the MCP protocol. In different UI tools you can register MCP tools via their URL. The default URL for the openLCA MCP tools is [http://127.0.0.1:8090/mcp](http://127.0.0.1:8090/mcp) and it supports streamable HTTP connections (you can change the port 8090 to something else, \*setting it to 0 will open it on a default port in future versions). When your agent is connected, you can quickly build widgets live in openLCA:
+Register the openLCA MCP server URL in your AI client. The default URL is `http://127.0.0.1:8090/mcp`, and the server supports Streamable HTTP. If you change the port in openLCA, use the same port in your client. Once your agent is connected, you can ask it to build a widget.
 
-![](../media/widget_image-07.png)
+![Example prompt for building a widget with an AI agent](../media/widget_image-07.png)
 
-You can track then in openLCA how it builds the widget:
+You can follow the agent’s progress in openLCA.
 
-![](../media/widget_image-08.png)
+![Widget build progress in openLCA](../media/widget_image-08.png)
 
-You can also connect to existing widgets and edit them or iterate with the agent until you like it.
+You can also connect the agent to an existing widget and refine it as you go.
