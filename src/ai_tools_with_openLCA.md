@@ -8,7 +8,7 @@ The MCP server is a feature under development and its functionalities are being 
 
 Both features can be found under **Tools > Developer tools**. Together they offer users an LCA copilot as well as powerful functionalities to automate foreground model building, reading BoMs, LCA data mapping, generation of large parameterised models in seconds. Users are advised to work with good AI practices as they would with any other tools.
 
-![IPC and MCP server options under Developer tools](media/openlca-mcp-and-ipc-servers.png)
+![IPC and MCP server options under Developer tools](.media/openlca-mcp-and-ipc-servers.png)
 
 *IPC and MCP server options under Developer tools*
 
@@ -70,7 +70,7 @@ In v 2.7.1 the assistant can run the calculation through a connected IPC server 
 
 Open the **Model graph** to check the brick provider link. In the example run, the climate change result was **227.83 kg CO₂ eq per wall**. A different database or provider can change the result.
 
-![Brick wall practice model graph showing the brick provider linked to a 960 kg input for one wall](media/brick-wall-practice-model-graph.png)
+![Brick wall practice model graph showing the brick provider linked to a 960 kg input for one wall](.media/brick-wall-practice-model-graph.png)
 
 *Brick wall practice model graph in openLCA.*
 
@@ -84,11 +84,11 @@ Prompt (requires your approval in the chat):
 
 > Find the **Brick, at plant {RER}** product flow and confirm that it uses kilograms. If it is unavailable, show me alternative brick flows. Plan an EPD data set named **Brick EPD practice** with a declared unit of 1 kg. Include A1–A3 as one production module, A4 and A5 for transport to site and installation, B1 through B7 as individual use-stage modules, C1 through C4 as individual end-of-life modules, and D for benefits and loads beyond the system boundary. Show me the plan and wait for approval before saving.
 
-![Brick EPD practice in the EPDs folder in openLCA](media/brick-epd-practice-folder.png)
+![Brick EPD practice in the EPDs folder in openLCA](.media/brick-epd-practice-folder.png)
 
 *Brick EPD practice in the EPDs folder.*
 
-![Brick EPD practice showing a declared amount of 1 kg and the modules table](media/brick-epd-practice-modules.png)
+![Brick EPD practice showing a declared amount of 1 kg and the modules table](.media/brick-epd-practice-modules.png)
 
 *Brick EPD practice showing the declared product and the module setup.*
 
