@@ -47,43 +47,16 @@ After your session, closing the MCP dialog leaves the server running. To stop it
 > ***Note:***If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
 
 
-### Example: Build an LCA model of a brick wall with BAFU with example prompts
+### Example: Build and calculate a brick wall
 
-Model the upstream supply of bricks for **one wall**. Open a practice database with brick production data and **EF 3.1 Method (adapted)** installed. Connect your assistant to openLCA through MCP and send these prompts in the same chat.
+With an active database containing BAFU, use this prompt to build a brick wall in Europe with 960 kg of bricks 
 
-1. Find a brick provider
-
-   > Find brick providers in the active openLCA database that supply bricks in kilograms. Show me the product, provider, and location. Look for **Brick, at plant {RER}** and wait for me to choose a provider.
-
-   Tell the assistant which provider to use. The example result below uses **Brick, at plant {RER}**.
-
-2. Plan the wall process
-
-   > Using the provider I chose, plan a process named **Brick wall practice** with a reference output of one wall. Make brick volume (0.5 m³) and density (1,920 kg/m³) adjustable process parameters. Multiply them to get the brick input in kilograms. Show me the plan and wait for approval before saving.
-
-   Check that the plan uses **960 kg of brick** for **one wall**.
-
-3. Build and calculate
-
-   > I approve the plan. Save the process and create a product system that prefers default providers.
-   
-4. Run a calculation
-> ***Note 2:*** In v 2.7.1 the assistant can run the calculation through a connected IPC server (from v2.7.2, the MCP server is expected to have far more features. You can also open the product system in openLCA, select **Calculate**, and enter the same settings. [openLCA calculation documentation](https://greendelta.github.io/openLCA-ApiDoc/results/calculate.html)
-
-   > Connect to the IPC server on port 8080, verify the brick link, then calculate **one wall** with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
-
-Open the **Model graph** to check the brick provider link. In the example run, the climate change result was **227.83 kg CO₂ eq per wall**. A different database or provider can change the result.
-
-![Brick wall practice model graph showing the brick provider linked to a 960 kg input for one wall](./media/brick-wall-practice-model-graph.png)
-
-*Brick wall practice model graph in openLCA.*
+> Find brick providers in the active openLCA database that supply bricks in kilograms. Show me the product, provider, and location, including **Brick, at plant {RER}** if available. Wait for me to choose. Then plan a process named **Brick wall practice** with a reference output of **one wall**. Set brick volume (0.5 m³) and density (1,920 kg/m³) as adjustable parameters and multiply them to get **960 kg of brick per wall**. Show me the plan and wait for approval before saving. Once approved, save the process and create a product system that prefers default providers. Verify the selected brick provider link, then use the IPC server on port 8080 to calculate one wall with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
+Check the brick provider link in the **Model graph**. You can also run the calculation from the product system’s **Calculate** dialog using the same settings. 
 
 ### Example: Create a skeleton model for an EPD
 
 Use the same practice database to set up an environmental product declaration (EPD) for **1 kg of brick**. Send both prompts in the same MCP chat.
-
-### Example: create EPD modules for the brick
-
 Prompt (requires your approval in the chat):
 
 > Find the **Brick, at plant {RER}** product flow and confirm that it uses kilograms. If it is unavailable, show me alternative brick flows. Plan an EPD data set named **Brick EPD practice** with a declared unit of 1 kg. Include A1–A3 as one production module, A4 and A5 for transport to site and installation, B1 through B7 as individual use-stage modules, C1 through C4 as individual end-of-life modules, and D for benefits and loads beyond the system boundary. Show me the plan and wait for approval before saving.
