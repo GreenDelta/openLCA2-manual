@@ -4,7 +4,7 @@ When you repeat a task in openLCA, you can now build a widget using natural lang
 Internally, widgets use a shared IPC server so they can read and write data sets or run calculations via the IPC protocol. They use web technology and can be displayed directly in openLCA via an embedded browser or opened in an external browser.
 
 
-## ACtivating  the widget feature in openLCA
+## Activating  the widget feature in openLCA
 
 - Widgets are currently an experimental feature. To enable them, go to **File → Preferences → Experimental features → Enable widget tooling**.
 
@@ -38,6 +38,6 @@ Internally, widgets use a shared IPC server so they can read and write data sets
 
 You can follow the agent’s progress in openLCA.
 
-![Widget build progress in openLCA](./media/widget_image-08.png)
+ ![Widget build progress in openLCA](./media/widget_image-08.png)
 
 You can also connect the agent to an existing widget and refine it as you go.

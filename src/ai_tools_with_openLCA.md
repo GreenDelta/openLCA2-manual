@@ -1,4 +1,4 @@
-# Working with openLCA using AI tools
+# Working with openLCA using AI tools - Test it out in your LCA workflows to automate daily tasks!
 
 You can connect AI tools to openLCA using the new **MCP server** or existing IPC server. The MCP server is currently under development to allow users to build their own tools within openLCA as well.
 
@@ -31,7 +31,7 @@ The current tool definitions can be found in the [openLCA MCP tool schemas](http
 
 > ***Note:*** MCP can only use functions that are provided as MCP tools, these tools are currently being expanded. Until they are all available, other tasks must be carried out directly in openLCA or through another interface such as IPC.
 
-## Get started with the openLCA MCP server - Test it out in your LCA workflows!
+## Get started with the openLCA MCP server
 
 1. Open a practice database or a copy of the database you want to use. (Note: when starting out testing, it is advised to work with open-source databases such as BAFU or an empty database)
 2. Select **Tools > Developer tools > MCP Server** in openLCA and start the server. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.
