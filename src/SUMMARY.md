@@ -152,7 +152,7 @@
 - [Updating background of databases](migration.md)
 - [Migrating models from other software to openLCA](migrating_other_software.md)
 - [Using AI tools with openLCA](ai_tools_with_openLCA-md)
-- [Build your own custom tools within openLCA](create_your_own_widget_in_openLCA)
+- [# Build your own custom widgets in openLCA (openLCA v2.6.2 onwards)](create_your_own_widget_in_openLCA)
 - [Collaboration in Teams](collaboserver.md)
 - [openLCA cheat sheet](cheat/README.md)
   - [Usage](cheat/usage.md)
