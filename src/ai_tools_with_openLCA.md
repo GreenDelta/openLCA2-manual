@@ -8,7 +8,7 @@ The MCP server is a feature under development and its functionalities are being 
 
 Both features can be found under **Tools > Developer tools**. Together they offer users an LCA copilot as well as powerful functionalities to automate foreground model building, reading BoMs, LCA data mapping, generation of large parameterised models in seconds. Users are advised to work with good AI practices as they would with any other tools.
 
-![IPC and MCP server options under Developer tools](./media/openlca-mcp-and-ipc-servers.png)
+![IPC and MCP server options under Developer tools](./media/openlca_mcp_and_ipc_servers.png)
 
 *IPC and MCP server options under Developer tools*
 
