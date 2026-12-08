@@ -73,6 +73,7 @@ Model the upstream supply of bricks for **one wall**. Open a practice database w
    > Connect to the IPC server on port 8080, verify the brick link, then calculate **one wall** with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
 
 
+In v2.7.1 the assistant can run the calculation through a connected IPC server (from v2.7.2, the MCP server is expected to have far more features. You can also open the product system in openLCA, select **Calculate**, and enter the same settings. [openLCA calculation documentation](https://greendelta.github.io/openLCA-ApiDoc/results/calculate.html)
 
 Open the **Model graph** to check the brick provider link. In the example run, the climate change result was **227.83 kg CO₂ eq per wall**. A different database or provider can change the result.
 
