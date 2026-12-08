@@ -30,6 +30,7 @@ The available functions depend on the tools provided by the openLCA MCP server.
 The current tool definitions can be found in the [openLCA MCP tool schemas](https://github.com/GreenDelta/olca-app/tree/master/olca-app/src/org/openlca/app/tools/mcp/tools/schemas).
 
 > ***Note:*** MCP can only use functions that are provided as MCP tools, these tools are currently being expanded. Until they are all available, other tasks must be carried out directly in openLCA or through another interface such as IPC.
+> If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
 
 ## Get started with the openLCA MCP server
 
@@ -43,9 +44,6 @@ After your session, closing the MCP dialog leaves the server running. To stop it
 
 > ***Note:*** AI tools can make mistakes when selecting data sets, units, providers, or parameters. Always check the model in openLCA before using the results.
 > The MCP server allows you to access the modelling functionality to accomplish your modelling tasks, however at times the AI tool might make subjective decisions which must be reviewed by the user.
-
-> ***Note:***If you would like to run calculations, in v2.7.1, you will additionally have to turn on the IPC server under **Tools > Developer tools > IPC Server** in openLCA and start the server. Then you can use natural language again to connect to the IPC server (on port 8080 by default or another)
-
 
 ### Example: Build and calculate a brick wall
 
