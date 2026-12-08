@@ -1,4 +1,4 @@
-# Working with openLCA using AI tools - Test it out in your LCA workflows to automate daily tasks!
+# Working with openLCA using AI tools - Test it out in your LCA workflows to automate daily LCA tasks!
 
 You can connect AI tools to openLCA using the new **MCP server** or existing IPC server. The MCP server is currently under development to allow users to build their own tools within openLCA as well.
 
