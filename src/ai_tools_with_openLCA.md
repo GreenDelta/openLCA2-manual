@@ -35,10 +35,11 @@ The current tool definitions can be found in the [openLCA MCP tool schemas](http
 ## Get started with the openLCA MCP server
 
 1. Open a practice database or a copy of the database you want to use. (Note: when starting out testing, it is advised to work with open-source databases such as BAFU or an empty database)
-2. Select **Tools > Developer tools > MCP Server** in openLCA and start the server. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.
-3. In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. 
-4. OR Enable it in an AI agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090 and IPC server on port 8080".
-5. Test the connection, for example ask the assistant to find the number of processes in the active database or look for a process you recognize and compare the answer with the data set you can find in openLCA. The MCP Server dialog's **Tool calls** list lets you confirm that the assistant queried openLCA.
+2. Start the server - select **Tools > Developer tools > MCP Server** in openLCA 
+3. To connect the AI tool to the MCP server:
+	option a. Copy the full URL shown in the dialog. With the default port it is `http://127.0.0.1:8090/mcp`.In an MCP-compatible AI client running locally, add the URL as a **Streamable HTTP** MCP server. 
+	option b. Enable it in an AI agent chat. When using a chat, you can also simply use natural language such as "connect to the MCP server on port 8090" (and optionally IPC server on port 8080).
+4. Test the connection, for example ask the assistant to find the number of processes in the active database or look for a process you recognize and compare the answer with the data set you can find in openLCA. The MCP Server dialog's **Tool calls** list lets you confirm that the assistant queried openLCA.
 
 After your session, closing the MCP dialog leaves the server running. To stop it, use the stop button in the dialog or close the database. If you connect a hosted AI service through your client, check whether you can share the database information returned to the assistant. [openLCA MCP server source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpService.java) · [MCP Server dialog source](https://github.com/GreenDelta/olca-app/blob/v2.7.1/olca-app/src/org/openlca/app/tools/mcp/McpDialog.java)
 
