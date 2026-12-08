@@ -6,36 +6,36 @@ Internally, widgets use a shared IPC server so they can read and write data sets
 
 Widgets are currently an experimental feature. To enable them, go to **File → Preferences → Experimental features → Enable widget tooling**.
 
-![Enable widget tooling in openLCA Preferences](../media/widget_image-01.png)
+![Enable widget tooling in openLCA Preferences](./media/widget_image-01.png)
 
 After restarting openLCA, you’ll see **Widgets** in the **Tools** menu.
 
-![Widgets entry in the Tools menu](../media/widget_image-02.png)
+![Widgets entry in the Tools menu](./media/widget_image-02.png)
 
 Select **Widgets** to open the widget manager. From there, you can open your widgets in openLCA or in a web browser, or export them to share with others.
 
-![Widget manager with its context menu open](../media/widget_image-03.png)
+![Widget manager with its context menu open](./media/widget_image-03.png)
 
 Here’s an example of a widget:
 
-![Example widget running in openLCA](../media/widget_image-04.png)
+![Example widget running in openLCA](./media/widget_image-04.png)
 
 ## Building widgets with AI agents
 
 Once you enable widget tooling, the **MCP Server** dialog also shows a **Widget** menu.
 
-![Widget menu in the MCP Server dialog](../media/widget_image-05.png)
+![Widget menu in the MCP Server dialog](./media/widget_image-05.png)
 
 Select **New widget** to create a widget and start its server. An AI agent connected to the MCP server can then use the widget tools.
 
-![Widget tools available to a connected AI agent](../media/widget_image-06.png)
+![Widget tools available to a connected AI agent](./media/widget_image-06.png)
 
 Register the openLCA MCP server URL in your AI client. The default URL is `http://127.0.0.1:8090/mcp`, and the server supports Streamable HTTP. If you change the port in openLCA, use the same port in your client. Once your agent is connected, you can ask it to build a widget.
 
-![Example prompt for building a widget with an AI agent](../media/widget_image-07.png)
+![Example prompt for building a widget with an AI agent](./media/widget_image-07.png)
 
 You can follow the agent’s progress in openLCA.
 
-![Widget build progress in openLCA](../media/widget_image-08.png)
+![Widget build progress in openLCA](./media/widget_image-08.png)
 
 You can also connect the agent to an existing widget and refine it as you go.
