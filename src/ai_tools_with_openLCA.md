@@ -8,15 +8,14 @@ The MCP server is a feature under development and its functionalities are being 
 
 Both features can be found under **Tools > Developer tools**. Together they offer users an LCA copilot as well as powerful functionalities to automate foreground model building, reading BoMs, LCA data mapping, generation of large parameterised models in seconds. Users are advised to work with good AI practices as they would with any other tools.
 
-![](../media/openlca-mcp-and-ipc-servers.png)
+![IPC and MCP server options under Developer tools](../media/openlca-mcp-and-ipc-servers.png)
 
 *IPC and MCP server options under Developer tools*
 
 ## openLCA MCP server
 
 The **Model Context Protocol (MCP) server** lets an AI assistant use selected openLCA functions directly. When an AI tool connects to the MCP server, openLCA tells it which tools are available and which inputs these tools require.
-
-The AI assistant can then call these tools during a conversation.
+The AI assistant can then call these tools during a conversation as required for your use case.
 
 For example, it can use:
 

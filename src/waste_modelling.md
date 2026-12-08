@@ -17,7 +17,7 @@ _Model graph displaying the material flow logic_
 ### Creating a waste treatment process (material flow logic)
 
 1. Right-click "Processes" &#8594; "New process"  &#8594; "Create a waste treatment process".
-2. 2.	Choose a (previously created) waste flow as your quantitative reference &#8594; click "Finish". The chosen waste flow is now an input to your waste treatment process.
+2. Choose a (previously created) waste flow as your quantitative reference &#8594; click "Finish". The chosen waste flow is now an input to your waste treatment process.
 
 ![](media/mfl_creating_wtp.png)  
 _Creation of a waste treatment process, material flow logic_
