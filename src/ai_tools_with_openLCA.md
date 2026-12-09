@@ -81,6 +81,4 @@ With IPC, you can (for example):
 - automate repeated tasks
 - connect to external tools and exchange data
 
-Almost any workflow or function required when working with LCA or connecting to external tools can be handled with the IPC server.
-
-AI tools can help create or run these scripts. Users can use AI tools with the IPC server to do the tasks or create a script which the user can reuse to perform the following tasks without further use of AI.
+Almost any workflow or function required when working with LCA or connecting to external tools can be handled with the IPC server. Hence, AI tools can help create or run these scripts. Users can use AI tools with the IPC server to do the tasks or create a script that the user can reuse to perform the following tasks without further use of AI.
