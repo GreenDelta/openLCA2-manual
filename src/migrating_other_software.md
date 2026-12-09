@@ -31,7 +31,7 @@ Before migrating a project, classify it according to how it will be used in the 
 
 ### New projects
 
-For new projects, start directly in openLCA and use an appropriate database from openLCA Nexus [openLCA Nexus](https://nexus.openlca.org/); if you already have an active license for the database you are using, you can transform to the openLCA version; see [openLCA Nexus](https://nexus.openlca.org/faqs).
+For new projects, start directly in openLCA and use an appropriate database from [openLCA Nexus](https://nexus.openlca.org/); if you already have an active license for the database you are using, you can transform to the openLCA version; see [openLCA Nexus](https://nexus.openlca.org/faqs).
 
 > **Principle:** New modelling should be done in openLCA rather than starting a new project in another software and subsequently migrating it.
 
