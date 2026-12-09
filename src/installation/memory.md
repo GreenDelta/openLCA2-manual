@@ -2,6 +2,19 @@
 
 <div style='text-align: justify;'>
 
+<details open><summary>openLCA versions newer than 2.7.1</summary>
+
+Starting with openLCA 2.7.1, memory allocation is managed dynamically by openLCA and automatically adapts to the application's requirements. In normal use, users no longer need to adjust memory settings manually.
+
+The new memory management has a soft memory limit of 4 GB. openLCA attempts to stay below this limit but can use more memory when necessary, up to 75% of the available system memory. Certain operations, such as matrix calculations, may also require additional memory outside the Java memory allocation. openLCA periodically checks whether allocated memory can be released back to the system. This helps manage memory usage more efficiently, particularly when working with large databases and performing memory-intensive calculations.
+
+>_**Note:**_ The memory settings are no longer available on the configuration page. Advanced users who need to modify them can still do so in the openLCA.ini file in the openLCA installation directory. Changing these settings is generally not necessary and is not recommended for regular use.
+
+</details>
+
+<details><summary>openLCA versions older 2.7.1</summary>
+
+
 After the installation, openLCA can use a moderate amount of memory (RAM) from your computer, to allow use and installation on many, also weaker, computers. It is typically useful, however, to expand the memory, especially if you plan to use modern, larger background databases such as ecoinvent 3. The approach for expanding the memory is slightly different in Windows and Apple systems. 
 Check please the minimum requirements for allocated memory here (#link); as a general rule, 16GB RAM is sufficient. 
 
@@ -33,6 +46,8 @@ _How to access the "Preferences" in openLCA under macOS_
 _Preferences Configuration_
 
 Adjust your memory accordingly!
+
+</details>
 
 <details>
 <summary> macOS (old procedure) </summary>

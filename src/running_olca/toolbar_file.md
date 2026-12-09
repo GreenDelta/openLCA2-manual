@@ -10,26 +10,21 @@ The following options are available under **File**:
 
 -   **Preferences:** Under preferences, you can customize openLCA upon your needs. Here, you can find settings as memory allocation for openLCA, and language selection.
 
-    -   **Collaboration:** Here, you can select your preferred configurations for working with the collaboration server. Each bullet point comes already with a description and is not further described here:
+    -   **Collaboration:** Here, you can select your preferred configurations for working with the collaboration server. Each bullet point already comes with a description and is not further described here:
 
-        - _Check referenced changes_
-
-        - _Smart checking_
-		
-		- _Enable comments_
     
             ![](../media/settings_collaboration.png)  
             _Preferences Collaboration_
 
         More information about the Collaboration Server can be found in the respective [chapter](../collaboserver.md).
      
-     -  **Configuration:** Here you can choose among eleven available languages (Arabic, Bulgarian, Catalan, Chinese, English, French, German, Italian, Portuguese, Spanish or Turkish). You can also select the maximum memory usage (see [chapter](../installation/memory.md)).
+     -  **Configuration:** Here you can choose among eleven available languages (Arabic, Bulgarian, Catalan, Chinese, English, French, German, Italian, Portuguese, Spanish or Turkish). In older versions, you can also select the maximum memory usage (see [chapter](../installation/memory.md)).
      
         ![](../media/settings_configuration.png)  
         
         _Preferences Configuration_
         
-        - **Graphical editor theme:** You can change now the theme for the model graph and Sankey diagram namely: Dark, Light, Nord Dark, Nord Light, Poimandres. However, to access the dark mode for the whole application, you need to select it on your operating system.
+        - **Graphical editor theme:** You can now change the theme for the model graph and Sankey diagram namely: Dark, Light, Nord Dark, Nord Light, Poimandres. However, to access the dark mode for the whole application, you need to select it on your operating system.
         
             ![](../media/editor_theme.png)  
         

@@ -151,6 +151,7 @@
 - [Scripting in openLCA](scripting/README.md)
 - [Updating background of databases](migration.md)
 - [Migrating models from other software to openLCA](migrating_other_software.md)
+- [Using AI tools with openLCA](ai_tools_with_openLCA.md)
 - [Collaboration in Teams](collaboserver.md)
 - [openLCA cheat sheet](cheat/README.md)
   - [Usage](cheat/usage.md)

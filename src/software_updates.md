@@ -2,6 +2,27 @@
 
 # Latest software updates
 
+## 2.7.1
+
+- New memory management
+	- openLCA now sets a soft limit of 4 GB, and uses up to 75% of RAM only if it has to
+	- Manual memory configuration is no longer required
+- IPC API
+	- LCI, LCIA and LCC results can be grouped by tags
+- Imrpoved EcoSpold 1 import for BAFU
+	- `\` and `/` are supported as additional separators in category and sub-category fields
+	- Longer category paths can now be imported
+- Integrated MCP server (first version)
+	- Works with Codex, Claude Code, DeepSeek and other MCP-compatible models
+	- Can be used to explore AI-assisted LCA modelling
+- Validation improvements
+	- Database validation finds duplicate regionalized CFs
+	- Invalid uncertainty distribution parameters are found in the user interface and the database validation tool
+- Smaller improvements in the system dynamics editor
+- Excel export of EPDs
+- Additional templates for analysis groups
+- Updated reference data
+
 ## 2.7.0
 
 - Database migration tool

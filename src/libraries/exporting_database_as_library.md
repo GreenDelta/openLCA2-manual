@@ -2,7 +2,7 @@
 
 <div style='text-align: justify;'>
 
-To export a database as a library, open the database you wish to export. In the menu bar of openLCA go to "Tools" -> "Libraries" -> "Export (experimental)".
+To export a database as a library, open the database you wish to export. In the menu bar of openLCA go to "Tools" -> "Libraries" -> "Export (experimental)". We strongly recommend converting only the background processes of your database into a library, as functions such as defining parameters or using a process as the reference process in a product system are no longer available once the database has been converted into a library.
 
 ![](../media/library_menu_bar_2.png)
 <br/>_Menu bar in openLCA 2.6 to carry out a library export_
@@ -16,7 +16,7 @@ A window will appear in which you can choose the name of your library as well as
 3.	**With uncertainty distributions** – includes uncertainty distributions, if available, as defined per flow.
 4.	**Regionalized** – includes regionalized calculations, applicable when the database already contains regionalized flows (i.e., flows associated with specific locations).
 
-    >**_Note:_** enabling precalculated matrices, regionalization, and uncertainty distributions may significantly increase memory usage. 
+    >**_Note:_** enabling precalculated matrices, regionalization, and uncertainty distributions may significantly increase the size of the database and potentially the memory usage. 
 
 Once all settings have been selected as desired, click “OK” to create the library.
 
