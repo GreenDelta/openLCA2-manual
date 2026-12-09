@@ -53,6 +53,8 @@ With an active database containing BAFU, use this prompt to build a brick wall i
 > Find brick providers in the active openLCA database that supply bricks in kilograms. Show me the product, provider, and location, including **Brick, at plant {RER}** if available. Wait for me to choose. Then plan a process named **Brick wall practice** with a reference output of **one wall**. Set brick volume (0.5 m³) and density (1,920 kg/m³) as adjustable parameters and multiply them to get **960 kg of brick per wall**. Show me the plan and wait for approval before saving. Once approved, save the process and create a product system that prefers default providers. Verify the selected brick provider link, then use the IPC server on port 8080 to calculate one wall with **EF 3.1 Method (adapted)** and the processes’ default allocation settings. Show the impact results with their units.
 Check the brick provider link in the **Model graph**. You can also run the calculation from the product system’s **Calculate** dialog using the same settings. 
 
+![Brick wall](./media/brick-wall-practice-model-graph)
+
 ### Example: Create a skeleton model for an EPD
 
 Use the same practice database to set up an environmental product declaration (EPD) for **1 kg of brick**. Send both prompts in the same MCP chat.
